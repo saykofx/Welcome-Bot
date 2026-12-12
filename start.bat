@@ -1,4 +1,4 @@
 @echo off
-echo Demarrage du bot...
+echo launching the bot!
 bun run src/bot.ts
 pause
